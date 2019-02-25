@@ -17,6 +17,6 @@
 * Aggregate
 * Entity
 * ValueObject
-* [Domain Event](domain-event)
+* [Domain Event](Domain-Events)
 * Domain Service
 * Repository Interface
